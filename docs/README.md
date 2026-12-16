@@ -15,12 +15,17 @@
 
 OceanSim is a high-fidelity underwater simulation framework designed to accelerate the development of robust underwater perception solutions. Leveraging GPU-accelerated rendering and advanced physics-based techniques, OceanSim accurately models both visual and acoustic sensors, significantly reducing the simulation-to-real gap.
 
+# OceanSim 2.0: Towards Scaling Marine Perception with Synthetic Data
+
+<!-- arxiv https://arxiv.org/abs/2503.01074 -->
+<!-- subscription form https://docs.google.com/forms/d/e/1FAIpQLSfKWMhE4L6R4jjvEw_bfMtLigXbv5WZeijDah5vk2SpQZW1hA/viewform -->
+[![arXiv](https://img.shields.io/badge/arXiv-2503.01074-b31b1b.svg)](https://arxiv.org/abs/2609.20680)
+[![IsaacSim 5.0.0](https://img.shields.io/badge/IsaacSim-5.0.0-brightgreen.svg)](https://docs.isaacsim.omniverse.nvidia.com/latest/index.html)
 <a href="https://umfieldrobotics.github.io/OceanSim/">
-  <img src="../media/terrain-gen.gif" alt="OceanSim Demo" style="width:75%;">
+  <img src="../media/terrain-gen.gif" alt="OceanSim Demo" style="width:100%;">
 </a>
 
-Towards scaling marine perception with synthetic data, we are now bringing OceanSim 0.2 with our explorations and solutions for an underwater detection task by synthetic data. 
-
+Towards scaling marine perception with synthetic data, we are now bringing OceanSim 2.0 with our explorations and solutions for an underwater detection task by synthetic data. 
 ## Highlights
 ![OceanSim pitch](../media/pitch.png)
 <!-- GPU-accelerated, physics-based underwater sensor rendering, highly effetcive 3D workflows, open-source -->
